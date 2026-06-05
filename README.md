@@ -1,16 +1,56 @@
-# React + Vite
+# ☕ Mocha Café & Bar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium 3D interactive restaurant website built with modern web technologies featuring immersive animations, stunning UI, responsive design, and a luxury dining experience.
 
-Currently, two official plugins are available:
+## 🌐 Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Live Demo: https://mocha-cafe.onrender.com
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Premium 3D UI Experience
+* Responsive Design
+* Interactive Food Showcase
+* Modern Animations
+* Luxury Restaurant Branding
+* Mobile Friendly
+* Optimized Performance
 
-## Expanding the ESLint configuration
+## 🚀 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* JavaScript
+* HTML5
+* CSS3
+* React/Vite (if applicable)
+* Three.js (if applicable)
+* GSAP (if applicable)
+
+## 📸 Screenshots
+
+(Add screenshots here)
+
+## 🛠️ Installation
+
+```bash
+git clone https://github.com/yourusername/mocha-cafe.git
+
+cd mocha-cafe
+
+npm install
+
+npm run dev
+```
+
+## 📦 Build
+
+```bash
+npm run build
+```
+
+## 👨‍💻 Author
+
+Vikash Kumar Ojha
+
+## ⭐ Support
+
+If you like this project, please give it a star on GitHub.
